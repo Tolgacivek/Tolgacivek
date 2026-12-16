@@ -1,0 +1,1 @@
+Brand logo paths: https://github.com/simple-icons/simple-icons (OpenAI: tag 13.0.0). VS Code foreground: https://github.com/tandpfun/skill-icons/blob/main/icons/VSCode-Dark.svg. Brand marks belong to their respective owners. Tile styling and composition customized.
